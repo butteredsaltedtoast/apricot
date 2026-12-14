@@ -1,0 +1,13 @@
+{
+    "name": "apricot",
+    "manifest_version": 3,
+    "version": "0.1.0",
+    "description": "a cleaner, faster ap classroom",
+    "content_scripts": [
+        {
+            "matches": ["https://apclassroom.collegeboard.org/*"],
+            "js": ["content.js"],
+            "css": ["content.css"]
+        }
+    ]
+}
