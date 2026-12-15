@@ -4,7 +4,7 @@
 screenshot will go here!
 
 ## features
-- ummm it turns answer choices red right now loll
+- visible frq word count
 
 ## how do i install?
 1. download the latest zip from releases, unzip it somewhere
@@ -17,7 +17,7 @@ screenshot will go here!
 - theme picker with default orange accents on dark theme
 - keyboard shortcuts for picking, flagging, and next/prev questions
 - hotkey for striking an answer choice
-- frq autosave and word count
+- frq autosave
 - question grid with unanswered highlighted
 - due date dashboard
 

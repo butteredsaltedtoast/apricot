@@ -1,3 +1,7 @@
 .lrn-mcq-option {
     background: #ff0000;
 }
+
+.lrn-toolbar-footer {
+    display: block !important;
+}
