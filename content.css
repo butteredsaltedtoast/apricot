@@ -1,3 +1,13 @@
+:root {
+    --apricot-bg: #161412;
+    --apricot-surface: #211e1b;
+    --apricot-text: #ece6df;
+    --apricot-text-muted: #a59d94;
+    --apricot-border: #3a3530;
+    --apricot-accent: #f28c38;
+    --apricot-accent-text: #1a1410;
+}
+
 .lrn-mcq-option {
     background: #ff0000;
 }
